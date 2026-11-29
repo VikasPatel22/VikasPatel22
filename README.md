@@ -14,6 +14,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-BUILTBYVIKAS.PAGES.DEV-E88D63?style=for-the-badge)](https://builtbyvikas.pages.dev)
 [![GitHub](https://img.shields.io/badge/GITHUB-VIKASPATEL22-16232E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VikasPatel22)
+[![loopcircuit](https://img.shields.io/badge/LOOPCIRCUIT-AGENT%20CIRCUIT--BREAKER-FFB800?style=for-the-badge&logo=zap&logoColor=black)](https://github.com/VikasPatel22/loopcircuit)
 [![groundanchor](https://img.shields.io/badge/GROUNDANCHOR-AI%20VERIFIER-0F172A?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/VikasPatel22/groundanchor)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
@@ -51,6 +52,36 @@ Currently focused on:
 ---
 
 ### Featured Systems &amp; Open Source
+
+#### ⚡ [loopcircuit](https://github.com/VikasPatel22/loopcircuit) — Autonomous Agent Loop Governor, Circuit-Breaker & Anti-Thrashing Engine
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
+[![Latency](https://img.shields.io/badge/Latency-Sub--1ms-success?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
+
+Sub-millisecond loop governor and state circuit-breaker that protects autonomous LLM agents against infinite loops, ping-pong tool oscillation, error vortices, and token budget exhaustion.
+- **Multi-Period Cycle Detection**: Catches 1-step repetitions, 2-step ping-pong tool thrashing, and period-$k$ wandering cycles via canonical argument hashing.
+- **Error Vortex Traps**: Detects repeated tool failures and normalizes error messages to halt recursive retries before budget burn.
+- **Autonomous Interventions**: Injects dynamic recovery prompts into the agent loop before tripping the circuit-breaker.
+- **Runtime Governor Decorator**: `@governed(max_steps=20, max_cost=0.50, action="intervene")` for sync and async tool loops.
+
+```bash
+pip install loopcircuit
+```
+
+```python
+import loopcircuit
+
+breaker = loopcircuit.CircuitBreaker(max_steps=25, thrash_threshold=3, action="intervene")
+
+for step in agent_execution():
+    with breaker.step(tool=step.tool_name, args=step.tool_args) as state:
+        if state.intervention:
+            agent.inject_recovery_context(state.intervention.recovery_prompt)
+        step.execute()
+```
+
+<br/>
 
 #### 🛡️ [groundanchor](https://github.com/VikasPatel22/groundanchor) — Deterministic Factual Grounding & Hallucination Verifier for RAG & Agents
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
