@@ -48,7 +48,26 @@ Currently focused on:
 
 ---
 
-### Featured Open Source
+### Featured Systems &amp; Open Source
+
+#### 🚀 [EdgeMind AI Studio](https://github.com/VikasPatel22/EdgeMind) — High-Performance Local AI Image Studio &amp; REST API Engine
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/EdgeMind/blob/main/LICENSE)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Flask](https://img.shields.io/badge/Flask-3.0+-000000?style=flat-square&logo=flask&logoColor=white)](https://palletsprojects.com/p/flask/)
+[![Hardware](https://img.shields.io/badge/Hardware-CUDA%20%7C%20Apple%20MPS%20%7C%20CPU-success?style=flat-square)](https://github.com/VikasPatel22/EdgeMind)
+
+Self-optimizing generative AI engine engineered to run across any hardware without overflowing VRAM or RAM.
+- **1-Step Hyper-SD Acceleration**: Near-instant photorealistic image generation in 1 inference step.
+- **Hardware Telemetry &amp; Dynamic Profiling**: Probes GPU/CPU/RAM and tunes optimization tiers (Ultra, High, Medium, Low VRAM).
+- **Zero-Leak Memory Lifecycle**: Automated timer unloads, cache eviction, and one-click VRAM purge.
+- **Streaming REST API**: Direct binary PNG generation stream with interactive Swagger documentation.
+
+```bash
+git clone https://github.com/VikasPatel22/EdgeMind.git
+cd EdgeMind && pip install -r requirements.txt
+```
+
+<br/>
 
 #### 📦 [everynow](https://github.com/VikasPatel22/everynow) — Modern everyday Python utilities (v0.4.0)
 [![PyPI version](https://img.shields.io/pypi/v/everynow.svg?color=E88D63&style=flat-square)](https://pypi.org/project/everynow/)
@@ -68,6 +87,8 @@ pip install everynow
 
 #### AI & Systems
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20%26%20Loop%20Engineering-E88D63?style=flat-square)
 ![Agentic Systems](https://img.shields.io/badge/Agentic%20Systems-16232E?style=flat-square)
