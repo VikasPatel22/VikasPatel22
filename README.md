@@ -50,21 +50,43 @@ Currently focused on:
 
 ### Featured Systems &amp; Open Source
 
-#### 🚀 [EdgeMind AI Studio](https://github.com/VikasPatel22/EdgeMind) — High-Performance Local AI Image Studio &amp; REST API Engine
+#### 🚀 [EdgeMind](https://github.com/VikasPatel22/EdgeMind) — High-Performance Local AI Image Generation Engine & Python SDK
+[![PyPI version](https://img.shields.io/pypi/v/edgemind-ai.svg?color=E88D63&style=flat-square)](https://pypi.org/project/edgemind-ai/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/EdgeMind/blob/main/LICENSE)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.0+-000000?style=flat-square&logo=flask&logoColor=white)](https://palletsprojects.com/p/flask/)
 [![Hardware](https://img.shields.io/badge/Hardware-CUDA%20%7C%20Apple%20MPS%20%7C%20CPU-success?style=flat-square)](https://github.com/VikasPatel22/EdgeMind)
 
-Self-optimizing generative AI engine engineered to run across any hardware without overflowing VRAM or RAM.
+Self-optimizing headless generative AI engine & Python SDK engineered for zero-leak VRAM memory management and automated 1-step Hyper-SD LoRA fusion.
 - **1-Step Hyper-SD Acceleration**: Near-instant photorealistic image generation in 1 inference step.
-- **Hardware Telemetry &amp; Dynamic Profiling**: Probes GPU/CPU/RAM and tunes optimization tiers (Ultra, High, Medium, Low VRAM).
-- **Zero-Leak Memory Lifecycle**: Automated timer unloads, cache eviction, and one-click VRAM purge.
-- **Streaming REST API**: Direct binary PNG generation stream with interactive Swagger documentation.
+- **Pure Python SDK**: Zero web bloat — embed generation directly in bots, agents, and pipelines via `import edgemind`.
+- **Dynamic Hardware Profiling**: Probes GPU/CPU/RAM and tunes optimization tiers (Ultra, High, Medium, Low VRAM).
+- **Rich Output Wrapper**: Native PIL, NumPy, Base64, and binary streams with embedded PNG metadata.
 
 ```bash
-git clone https://github.com/VikasPatel22/EdgeMind.git
-cd EdgeMind && pip install -r requirements.txt
+pip install edgemind-ai
+```
+
+```python
+import edgemind
+image = edgemind.generate("A celestial lion sculpted from galaxy nebulas, 8k", steps=1, save=True)
+image.show()
+```
+
+<br/>
+
+#### 🎨 [EdgeMind Studio](https://github.com/VikasPatel22/EdgeMind-Studio) — Cybernetic Dark HUD & REST API Server
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/EdgeMind-Studio/blob/main/LICENSE)
+[![Flask](https://img.shields.io/badge/Flask-3.0+-000000?style=flat-square&logo=flask&logoColor=white)](https://palletsprojects.com/p/flask/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg?style=flat-square)](https://github.com/VikasPatel22/EdgeMind-Studio)
+
+Standalone dark cybernetic web UI dashboard and streaming REST API server powered by the EdgeMind engine.
+- **Dark Cybernetic HUD**: Real-time prompt feedback, aspect ratio selectors, preset styles, and gallery viewer.
+- **Streaming REST API**: Direct binary PNG generation stream with interactive Swagger/OpenAPI at `/docs`.
+- **One-Click Launchers**: Pre-configured `start.bat` and `start.sh` for instant local setup.
+
+```bash
+git clone https://github.com/VikasPatel22/EdgeMind-Studio.git
+cd EdgeMind-Studio && start.bat
 ```
 
 <br/>
