@@ -18,6 +18,8 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![groundanchor](https://img.shields.io/badge/GROUNDANCHOR-AI%20VERIFIER-0F172A?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/VikasPatel22/groundanchor)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
+[![PyPI loopcircuit](https://img.shields.io/badge/PyPI-LOOPCIRCUIT%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/loopcircuit/)
+[![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
 [![PyPI EdgeMind](https://img.shields.io/badge/PyPI-EDGEMIND--AI%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-ai/)
 [![PyPI everynow](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
 
@@ -54,6 +56,7 @@ Currently focused on:
 ### Featured Systems &amp; Open Source
 
 #### ⚡ [loopcircuit](https://github.com/VikasPatel22/loopcircuit) — Autonomous Agent Loop Governor, Circuit-Breaker & Anti-Thrashing Engine
+[![PyPI version](https://img.shields.io/pypi/v/loopcircuit.svg?color=E88D63&style=flat-square)](https://pypi.org/project/loopcircuit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-Sub--1ms-success?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
@@ -84,6 +87,7 @@ for step in agent_execution():
 <br/>
 
 #### 🛡️ [groundanchor](https://github.com/VikasPatel22/groundanchor) — Deterministic Factual Grounding & Hallucination Verifier for RAG & Agents
+[![PyPI version](https://img.shields.io/pypi/v/groundanchor.svg?color=E88D63&style=flat-square)](https://pypi.org/project/groundanchor/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-Sub--50ms-success?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
