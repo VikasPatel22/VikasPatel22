@@ -16,7 +16,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![GitHub](https://img.shields.io/badge/GITHUB-VIKASPATEL22-16232E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VikasPatel22)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
-[![Email](https://img.shields.io/badge/EMAIL-VikasPatel22@users.noreply.github.com-B8D4E3?style=for-the-badge&logo=gmail&logoColor=16232E)](mailto:VikasPatel22@users.noreply.github.com)
+[![PyPI](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
 
 <br/>
 
@@ -45,6 +45,20 @@ Currently focused on:
 - Zero-latency & low-memory reasoning engines
 - Agentic loops & modular skill systems
 - Edge AI + multi-cloud deployment (Cloudflare · AWS · Azure)
+
+---
+
+### Featured Open Source
+
+#### 📦 [everynow](https://github.com/VikasPatel22/everynow) — Modern everyday Python utilities (v0.4.0)
+[![PyPI version](https://img.shields.io/pypi/v/everynow.svg?color=E88D63&style=flat-square)](https://pypi.org/project/everynow/)
+[![Python versions](https://img.shields.io/pypi/pyversions/everynow.svg?style=flat-square)](https://pypi.org/project/everynow/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+
+Lightweight • Fully typed • Async capable • **Zero hard dependencies**
+```bash
+pip install everynow
+```
 
 ---
 
@@ -143,8 +157,8 @@ I'm open to collaborations, interesting AI systems work, and conversations aroun
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Visit%20Portfolio-E88D63?style=for-the-badge&logo=safari&logoColor=white)](https://builtbyvikas.pages.dev)
-[![Email Me](https://img.shields.io/badge/Send%20Email-16232E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:VikasPatel22@users.noreply.github.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
+[![Contact Form](https://img.shields.io/badge/Send%20Message-16232E?style=for-the-badge&logo=cloudflare&logoColor=white)](https://builtbyvikas.pages.dev/#contact)
 
 </div>
 
