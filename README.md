@@ -51,6 +51,32 @@ Currently focused on:
 
 ### Featured Systems &amp; Open Source
 
+#### 🛡️ [groundanchor](https://github.com/VikasPatel22/groundanchor) — Deterministic Factual Grounding & Hallucination Verifier for RAG & Agents
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
+[![Latency](https://img.shields.io/badge/Latency-Sub--50ms-success?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
+[![Zero API Cost](https://img.shields.io/badge/Cost-Zero%20API%20Calls-E88D63?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
+
+Sub-50ms deterministic verification engine auditing LLM outputs against source documents. Detects numerical drift, entity insertions, and polarity inversions with automated response sanitization.
+- **Entity & Numerical Anchor Check**: Flags currency shifts, percentage errors, and metric discrepancies.
+- **Polarity Inversion Detection**: Catches negation flips (e.g. "not supported" inverted to "supported").
+- **Attribution Matrix**: Okapi BM25, LCS, and lexical alignment scoring without external LLM judges.
+- **Runtime Guardrail Decorator**: `@guard(threshold=0.80, action="sanitize")` for sync and async pipelines.
+
+```bash
+pip install groundanchor
+```
+
+```python
+import groundanchor
+
+report = groundanchor.verify(sources=documents, response=llm_output)
+if not report.is_grounded:
+    clean_text = report.sanitized_response()
+```
+
+<br/>
+
 #### 🚀 [EdgeMind](https://github.com/VikasPatel22/EdgeMind) — High-Performance Local AI Image Generation Engine & Python SDK
 [![PyPI version](https://img.shields.io/pypi/v/edgemind-ai.svg?color=E88D63&style=flat-square)](https://pypi.org/project/edgemind-ai/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/EdgeMind/blob/main/LICENSE)
