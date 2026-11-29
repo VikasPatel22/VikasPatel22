@@ -16,7 +16,8 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![GitHub](https://img.shields.io/badge/GITHUB-VIKASPATEL22-16232E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VikasPatel22)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
-[![PyPI](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
+[![PyPI EdgeMind](https://img.shields.io/badge/PyPI-EDGEMIND--AI%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-ai/)
+[![PyPI everynow](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
 
 <br/>
 
