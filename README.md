@@ -25,7 +25,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![PyPI loopcircuit](https://img.shields.io/badge/PyPI-LOOPCIRCUIT%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/loopcircuit/)
 [![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
 [![PyPI EdgeMind](https://img.shields.io/badge/PyPI-EDGEMIND--AI%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-ai/)
-[![EdgeMind-Voice](https://img.shields.io/badge/EdgeMind--Voice-v0.1.0-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/VikasPatel22/EdgeMind-Voice)
+[![PyPI EdgeMind-Voice](https://img.shields.io/badge/PyPI-EDGEMIND--VOICE%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-voice/)
 [![PyPI everynow](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
 
 <br/>
@@ -225,6 +225,7 @@ cd EdgeMind-Studio && start.bat
 <br/>
 
 #### 🎙️ [EdgeMind-Voice](https://github.com/VikasPatel22/EdgeMind-Voice) — Local Speech Synthesis & Zero-Shot Voice Cloning Engine
+[![PyPI version](https://img.shields.io/pypi/v/edgemind-voice.svg?color=E88D63&style=flat-square)](https://pypi.org/project/edgemind-voice/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/EdgeMind-Voice/blob/main/LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-<250ms%20P50-success?style=flat-square)](https://github.com/VikasPatel22/EdgeMind-Voice)
@@ -239,7 +240,7 @@ Ultra-fast, zero-dependency local speech synthesis, acoustic zero-shot voice clo
 - **Memory Lifecycle Safety**: Native `purge_memory()` explicitly frees GPU caches and triggers GC to prevent VRAM leaks in long-running agent loops.
 
 ```bash
-git clone https://github.com/VikasPatel22/EdgeMind-Voice.git
+pip install edgemind-voice
 ```
 
 ```python
