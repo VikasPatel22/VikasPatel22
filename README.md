@@ -14,11 +14,13 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-BUILTBYVIKAS.PAGES.DEV-E88D63?style=for-the-badge)](https://builtbyvikas.pages.dev)
 [![GitHub](https://img.shields.io/badge/GITHUB-VIKASPATEL22-16232E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VikasPatel22)
+[![frontierharness](https://img.shields.io/badge/FRONTIERHARNESS-AGENT%20EXECUTION%20HARNESS-10B981?style=for-the-badge&logo=terminal&logoColor=white)](https://github.com/VikasPatel22/frontierharness)
 [![agent-skills](https://img.shields.io/badge/AGENT--SKILLS-PRODUCTION%20SUITE-6366F1?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/VikasPatel22/agent-skills)
 [![loopcircuit](https://img.shields.io/badge/LOOPCIRCUIT-AGENT%20CIRCUIT--BREAKER-FFB800?style=for-the-badge&logo=zap&logoColor=black)](https://github.com/VikasPatel22/loopcircuit)
 [![groundanchor](https://img.shields.io/badge/GROUNDANCHOR-AI%20VERIFIER-0F172A?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/VikasPatel22/groundanchor)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
+[![PyPI frontierharness](https://img.shields.io/badge/PyPI-FRONTIERHARNESS%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontierharness/)
 [![PyPI loopcircuit](https://img.shields.io/badge/PyPI-LOOPCIRCUIT%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/loopcircuit/)
 [![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
 [![PyPI EdgeMind](https://img.shields.io/badge/PyPI-EDGEMIND--AI%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-ai/)
@@ -55,6 +57,44 @@ Currently focused on:
 ---
 
 ### Featured Systems &amp; Open Source
+
+#### 🚀 [frontierharness](https://github.com/VikasPatel22/frontierharness) — Production Tool Execution, Safety &amp; Cognitive Orchestration Harness for Autonomous AI Agents
+[![PyPI version](https://img.shields.io/pypi/v/frontierharness.svg?color=E88D63&style=flat-square)](https://pypi.org/project/frontierharness/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
+[![Latency](https://img.shields.io/badge/Latency-1.08ms%20P50%20(Sub--10ms)-success?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
+[![Tests](https://img.shields.io/badge/Tests-31%2F31%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
+
+A production-grade, zero-dependency tool execution, sandboxing, and cognitive orchestration engine for autonomous AI agents. Built to power frontier agent harnesses like Claude Code and Antigravity:
+- **Surgical Diff Engine &amp; Path Security**: Bounded by workspace roots (`PathTraversalError`) with exact character target/replacement diffing, eliminating hallucinated file truncations.
+- **Cognitive Triad &amp; Role RBAC**: Specialized subagent triad (`Explorer` read-only, `Implementer` modifying, `Verifier` test-only) with enforced tool access boundaries.
+- **Docker Container Sandboxing**: Ephemeral `--network none` container execution with configurable memory limits and CPU quotas.
+- **Interactive Visual Diffs &amp; Approval Gate**: Terminal unified diff viewer (`+6 -1`, green/red) with explicit `[y/n/a]` confirmation prompts before mutating files.
+- **Time-Travel Checkpointing &amp; Instant Rewind**: Automatic pre-mutation snapshots enabling zero-guess `/undo` or rollback of both physical files and conversation memory.
+- **Automated Verification &amp; Self-Healing**: AST syntax validation + test runner gate with automatic recovery injection on test failures.
+- **Empirical Benchmarks (Python 3.11)**: **1.08 ms** read P50, **2.38 ms** write P50, **8.03 ms** surgical diff P50, and 31/31 unit tests passing.
+
+```bash
+pip install frontierharness
+```
+
+```python
+from frontierharness import ToolEngine, AdaptiveOrchestrator
+
+engine = ToolEngine(workspace_roots=["./workspace"])
+orchestrator = AdaptiveOrchestrator(engine=engine)
+
+# Surgical exact diff & automated verification gate
+orchestrator.execute_as_role("implementer", "edit_file", {
+    "path": "./workspace/main.py",
+    "target": "port = 8080",
+    "replacement": "port = 9000",
+})
+report = orchestrator.verify_and_heal(test_command="pytest")
+```
+
+<br/>
 
 #### 🧠 [agent-skills](https://github.com/VikasPatel22/agent-skills) — Production Agent Skills Suite, Linters & Specifications
 [![GitHub Stars](https://img.shields.io/github/stars/VikasPatel22/agent-skills.svg?color=E88D63&style=flat-square)](https://github.com/VikasPatel22/agent-skills)
