@@ -59,7 +59,7 @@ Currently focused on:
 ### Featured Systems &amp; Open Source
 
 #### 🚀 [frontierharness](https://github.com/VikasPatel22/frontierharness) — Production Tool Execution, Safety &amp; Cognitive Orchestration Harness for Autonomous AI Agents
-[![PyPI version](https://img.shields.io/pypi/v/frontierharness.svg?color=E88D63&style=flat-square)](https://pypi.org/project/frontierharness/)
+[![PyPI version](https://img.shields.io/badge/pypi-v0.1.1-E88D63?style=flat-square)](https://pypi.org/project/frontierharness/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-1.08ms%20P50%20(Sub--10ms)-success?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
