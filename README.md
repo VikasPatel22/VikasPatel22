@@ -101,12 +101,13 @@ report = orchestrator.verify_and_heal(test_command="pytest")
 #### 🧠 [agent-skills](https://github.com/VikasPatel22/agent-skills) — Production Agent Skills Suite, Linters & Specifications
 [![GitHub Stars](https://img.shields.io/github/stars/VikasPatel22/agent-skills.svg?color=E88D63&style=flat-square)](https://github.com/VikasPatel22/agent-skills)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/agent-skills)
-[![Skills: 4](https://img.shields.io/badge/Skills-4%20Production%20Modules-blue.svg?style=flat-square)](https://github.com/VikasPatel22/agent-skills)
+[![Skills: 5](https://img.shields.io/badge/Skills-5%20Production%20Modules-blue.svg?style=flat-square)](https://github.com/VikasPatel22/agent-skills)
 [![Platforms](https://img.shields.io/badge/Platforms-Claude%20%7C%20Antigravity%20%7C%20Cursor-6366F1?style=flat-square)](https://github.com/VikasPatel22/agent-skills)
 
 Curated production-grade operational specifications and deterministic tools for autonomous AI agents:
 - **`frontend-design`**: 20-section architectural UI/UX spec forcing agents to build human-crafted frontends, with an automated Python linter (`lint_design.py`) to eliminate generic AI templates.
 - **`frontier-harness`**: Operational protocol for AI agents to execute surgical diffs, orchestrate the Explorer/Implementer/Verifier triad, enforce path boundaries, run containerized tests, and manage time-travel checkpoints using `frontierharness`. Includes `harness_ctl.py` CLI environment verification.
+- **`chaos-breaker`**: Adversarial stress-testing and chaos injection protocol. Attacks newly authored code with boundary edge cases (nulls, NaNs, unicode, type inversions, injection payloads), emits forensic breakage reports, and guides self-healing remediation via `chaos_fuzz.py`.
 - **`loop-governor`**: High-frequency circuit breaker catching 1-step and 2-step tool thrashing (<100μs) and error vortices, powered by `loopcircuit`.
 - **`grounding-verifier`**: Sub-50ms CPU verifier auditing citations and detecting numerical/polarity drift with zero API calls, powered by `groundanchor`.
 - **Universal 1-Click Installers**: Automated deployment scripts for Windows (`install.ps1`) and macOS/Linux (`install.sh`) supporting custom machine paths.
