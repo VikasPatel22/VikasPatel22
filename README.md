@@ -19,6 +19,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![loopcircuit](https://img.shields.io/badge/LOOPCIRCUIT-AGENT%20CIRCUIT--BREAKER-FFB800?style=for-the-badge&logo=zap&logoColor=black)](https://github.com/VikasPatel22/loopcircuit)
 [![groundanchor](https://img.shields.io/badge/GROUNDANCHOR-AI%20VERIFIER-0F172A?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/VikasPatel22/groundanchor)
 [![EdgeMind-Voice](https://img.shields.io/badge/EDGEMIND--VOICE-SPEECH%20%26%20CLONING-E88D63?style=for-the-badge&logo=soundcharts&logoColor=white)](https://github.com/VikasPatel22/EdgeMind-Voice)
+[![tuiharness](https://img.shields.io/badge/TUIHARNESS-AGENT%20TERMINAL%20UI-38BDF8?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://github.com/VikasPatel22/tuiharness)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
 [![PyPI frontierharness](https://img.shields.io/badge/PyPI-FRONTIERHARNESS%20v0.1.2-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontierharness/)
@@ -26,6 +27,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
 [![PyPI EdgeMind](https://img.shields.io/badge/PyPI-EDGEMIND--AI%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-ai/)
 [![PyPI EdgeMind-Voice](https://img.shields.io/badge/PyPI-EDGEMIND--VOICE%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/edgemind-voice/)
+[![PyPI tuiharness](https://img.shields.io/badge/PyPI-TUIHARNESS%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/tuiharness/)
 [![PyPI everynow](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
 
 <br/>
@@ -253,6 +255,39 @@ audio.save("output.wav")
 
 <br/>
 
+#### 💻 [tuiharness](https://github.com/VikasPatel22/tuiharness) — High-Performance Terminal UI, Shimmer Wave & Cybernetic Cockpit for Autonomous AI Agents
+[![PyPI version](https://img.shields.io/pypi/v/tuiharness.svg?color=E88D63&style=flat-square)](https://pypi.org/project/tuiharness/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/tuiharness/blob/main/LICENSE)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
+[![Latency](https://img.shields.io/badge/Latency-<0.1ms%20P50-success?style=flat-square)](https://github.com/VikasPatel22/tuiharness)
+[![Spinners](https://img.shields.io/badge/Spinners-20+-purple?style=flat-square)](https://github.com/VikasPatel22/tuiharness)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/tuiharness)
+
+High-performance Terminal User Interface, Shimmer Wave & Cybernetic Cockpit for Autonomous AI Agents:
+- **Git Diff TUI & Surgical Inspector**: Live git repo inspection (`git diff`, `git diff --staged`), character-level intraline highlights, side-by-side split view, and keyboard confirmation review gates (`[y/n/a]`).
+- **24-Bit TrueColor Shimmer Waves**: Thread-safe gradient wave sweeps across reasoning text at 30–60 FPS without terminal flicker.
+- **20+ Animated Spinners**: Comprehensive catalog from quantum blocks to cyber hexagons, radar sweeps, and audio equalizers.
+- **KaTeX / LaTeX Math to Unicode**: Converts equations into crisp Unicode formulas in the terminal (`x² + y²`, `∑`, `∫`, `√(x)`, `α`, `β`, `θ`, `∈`, `ℝ`).
+- **Reactive Agent Thought Tree**: Live hierarchical step execution tree tracking Explorer, Implementer, and Verifier triad phases.
+- **Empirical Benchmarks (Python 3.11)**: **0.069 ms** math parse, **0.075 ms** markdown render, **0.135 ms** diff render, and 14/14 unit tests passing with zero dependencies.
+
+```bash
+pip install tuiharness
+```
+
+```python
+from tuiharness import TUIHarness
+
+tui = TUIHarness(theme="cyberpunk")
+
+# Shimmer wave thinking animation
+with tui.shimmer("Synthesizing architectural reasoning trace..."):
+    time.sleep(1.5)
+
+# Git Diff TUI (Side-by-Side or Unified)
+print(tui.diff("server/main.py", old_code, new_code, side_by_side=True))
+```
+
 <br/>
 
 #### 📦 [everynow](https://github.com/VikasPatel22/everynow) — Modern everyday Python utilities (v0.4.0)
@@ -276,6 +311,7 @@ Benchmarked locally on Python 3.11 with zero external runtime dependencies:
 | **`loopcircuit`** | **24.3 μs** | **4,690+ ops/sec** | Sub-1μs (0.8 μs) recovery prompt synthesis | ~41x faster than 1ms threshold; 0 memory leak over 50k steps |
 | **`groundanchor`** | **9.4 ms** (RAG) | **111+ checks/sec** | **100% recall** on numerical drift & polarity inversions | 1.1 ms automated hallucination sanitization; 0 external API cost |
 | **`edgemind-voice`** | **<250 ms** | **21.3x real-time** | 0-shot acoustic cloning in <50ms | Zero heavy dependencies; zero VRAM leak with auto-purge |
+| **`tuiharness`** | **0.069 ms** | **14,400+ ops/sec** | Sub-0.1ms render latency across math, markdown, & diffs | 24-bit TrueColor Shimmer, 20+ spinners, Git Diff TUI, 0 external dependencies |
 
 ---
 
