@@ -267,13 +267,13 @@ I'm currently exploring next-generation architectures for accurate, efficient re
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=VikasPatel22&show_icons=true&theme=transparent&hide_border=true&title_color=E88D63&icon_color=B8D4E3&text_color=c9d1d9&bg_color=161B22&border_radius=10" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=VikasPatel22&show_icons=true&theme=transparent&hide_border=true&title_color=E88D63&icon_color=B8D4E3&text_color=c9d1d9&bg_color=161B22&border_radius=10&include_all_commits=true&count_private=true" height="170"/>
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VikasPatel22&layout=compact&theme=transparent&hide_border=true&title_color=E88D63&text_color=c9d1d9&bg_color=161B22&border_radius=10" height="170"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=VikasPatel22&theme=transparent&hide_border=true&background=161B22&ring=E88D63&fire=E88D63&currStreakLabel=E88D63&sideLabels=B8D4E3&dates=8B949E&stroke=30363D&border_radius=10" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=VikasPatel22&theme=transparent&hide_border=true&background=161B22&ring=E88D63&fire=E88D63&currStreakLabel=E88D63&sideLabels=B8D4E3&dates=8B949E&stroke=30363D&border_radius=10&mode=daily" alt="Streak"/>
 
 </div>
 
