@@ -14,6 +14,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-BUILTBYVIKAS.PAGES.DEV-E88D63?style=for-the-badge)](https://builtbyvikas.pages.dev)
 [![GitHub](https://img.shields.io/badge/GITHUB-VIKASPATEL22-16232E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VikasPatel22)
+[![frontier-agent](https://img.shields.io/badge/FRONTIER--AGENT-AUTONOMOUS%20CODING%20CLI-0F172A?style=for-the-badge&logo=terminal&logoColor=white)](https://github.com/VikasPatel22/frontier-agent)
 [![frontierharness](https://img.shields.io/badge/FRONTIERHARNESS-AGENT%20EXECUTION%20HARNESS-10B981?style=for-the-badge&logo=terminal&logoColor=white)](https://github.com/VikasPatel22/frontierharness)
 [![agent-skills](https://img.shields.io/badge/AGENT--SKILLS-PRODUCTION%20SUITE-6366F1?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/VikasPatel22/agent-skills)
 [![loopcircuit](https://img.shields.io/badge/LOOPCIRCUIT-AGENT%20CIRCUIT--BREAKER-FFB800?style=for-the-badge&logo=zap&logoColor=black)](https://github.com/VikasPatel22/loopcircuit)
@@ -63,6 +64,25 @@ Currently focused on:
 ---
 
 ### Featured Systems &amp; Open Source
+
+#### 🤖 [frontier-agent](https://github.com/VikasPatel22/frontier-agent) — Sovereign Multi-Model Autonomous Coding CLI &amp; Terminal Cockpit
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/blob/main/LICENSE)
+[![Tests](https://img.shields.io/badge/Tests-20%2F20%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
+[![Multi-Model](https://img.shields.io/badge/Models-Gemini%20%7C%20Claude%20%7C%20OpenAI%20%7C%20Ollama%20%7C%20Custom-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
+
+An end-to-end terminal coding &amp; research AI agent uniting my entire agentic infrastructure (`frontierharness`, `loopcircuit`, `groundanchor`, `searchharnes`, `tuiharness`) into one interactive runtime:
+- **Multi-Model Router &amp; Live Gateways**: Native adapters for Gemini, Anthropic Claude, OpenAI-compatible gateways, local Ollama, and custom APIs with live model discovery, `attempt X/9` retry countdowns, and multimodal image/audio/video/PDF attachments.
+- **Safety, Anti-Loop &amp; Grounding Stack**: Safe/Auto/Plan/Yolo autonomy modes, workspace sandboxing, pre-mutation checkpoints with `/rewind` &amp; `/undo`, automatic 3-tier context compaction, `loopcircuit` thrash protection, and `groundanchor` factual audits.
+- **Modular `~/.frontier/skills/` Engine**: Recursive auto-discovery of `SKILL.md` modules, per-prompt relevance matching, on-demand skill loading &amp; script execution tools, and `/skills` management.
+- **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
+
+```bash
+git clone https://github.com/VikasPatel22/frontier-agent.git && cd frontier-agent && pip install -e .
+frontier
+```
+
+<br/>
 
 #### 🚀 [frontierharness](https://github.com/VikasPatel22/frontierharness) — Production Tool Execution, Safety &amp; Cognitive Orchestration Harness for Autonomous AI Agents
 [![PyPI version](https://img.shields.io/badge/pypi-v0.1.2-E88D63?style=flat-square)](https://pypi.org/project/frontierharness/)
