@@ -24,6 +24,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![searchharnes](https://img.shields.io/badge/SEARCHHARNES-FREE%20SEARCH%20%26%20SCRAPER-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/VikasPatel22/searchharnes)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
+[![PyPI frontieragent](https://img.shields.io/badge/PyPI-FRONTIERAGENT%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontieragent/)
 [![PyPI frontierharness](https://img.shields.io/badge/PyPI-FRONTIERHARNESS%20v0.1.2-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontierharness/)
 [![PyPI loopcircuit](https://img.shields.io/badge/PyPI-LOOPCIRCUIT%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/loopcircuit/)
 [![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
@@ -66,6 +67,7 @@ Currently focused on:
 ### Featured Systems &amp; Open Source
 
 #### 🤖 [frontier-agent](https://github.com/VikasPatel22/frontier-agent) — Sovereign Multi-Model Autonomous Coding CLI &amp; Terminal Cockpit
+[![PyPI version](https://img.shields.io/badge/pypi-v0.1.0-E88D63?style=flat-square)](https://pypi.org/project/frontieragent/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/blob/main/LICENSE)
 [![Tests](https://img.shields.io/badge/Tests-20%2F20%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
@@ -78,7 +80,7 @@ An end-to-end terminal coding &amp; research AI agent uniting my entire agentic 
 - **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
 
 ```bash
-git clone https://github.com/VikasPatel22/frontier-agent.git && cd frontier-agent && pip install -e .
+pip install frontieragent
 frontier
 ```
 
