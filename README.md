@@ -407,11 +407,11 @@ Benchmarked locally on Python 3.11 with zero external runtime dependencies:
 
 ### TypeScript / Node.js & VS Code Ecosystem
 
-Zero-dependency TypeScript ports with dual ESM + CommonJS exports, strict `.d.ts` declarations, and CLI binaries (verified on Node.js 22):
+Zero-dependency TypeScript engines bundled all-in-one inside `frontier-agent-vscode` **and** published as standalone GitHub repos (`npm install github:VikasPatel22/<repo>-js` or `git clone` to fork/modify freely, verified on Node.js 22):
 
 | Package / Extension | Format | Bundle / Tarball | Verification | Key Feature |
 | :--- | :--- | :--- | :--- | :--- |
-| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | VS Code Extension + VSIX | **20.98 KB** `.vsix` | **5/5 passing** | Native multi-model coding sidebar, `SecretStorage`, inline `SAFE` approvals, checkpoints & GroundAnchor audit |
+| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **21.27 KB** `.vsix` | **5/5 passing** | Bundles all 4 JS engines inside a multi-model coding sidebar (`SecretStorage`, `SAFE` approvals, checkpoints) |
 | **[`frontierharness-js`](https://github.com/VikasPatel22/frontierharness-js)** | Dual ESM / CJS + CLI | **57.0 kB** | **9/9 passing** | Path-bounded `SafeFilesystem`, surgical diffs, `CheckpointManager`, RBAC triad & `DockerSandbox` |
 | **[`searchharnes-js`](https://github.com/VikasPatel22/searchharnes-js)** | Dual ESM / CJS + CLI | **34.4 kB** | **7/7 passing** | Zero-key DDG/SearXNG/Wiki search, SAX HTML→Markdown scraper, BFS domain crawler & tool schemas |
 | **[`groundanchor-js`](https://github.com/VikasPatel22/groundanchor-js)** | Dual ESM / CJS + CLI | **31.8 kB** | **9/9 passing** | `$2.4B == 2.4 billion dollars` currency/entity audit, polarity inversion detector & sync/async `guard()` |
