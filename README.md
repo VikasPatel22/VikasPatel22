@@ -15,6 +15,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-BUILTBYVIKAS.PAGES.DEV-E88D63?style=for-the-badge)](https://builtbyvikas.pages.dev)
 [![GitHub](https://img.shields.io/badge/GITHUB-VIKASPATEL22-16232E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VikasPatel22)
 [![frontier-agent](https://img.shields.io/badge/FRONTIER--AGENT-AUTONOMOUS%20CODING%20CLI-0F172A?style=for-the-badge&logo=terminal&logoColor=white)](https://github.com/VikasPatel22/frontier-agent)
+[![frontier-agent-vscode](https://img.shields.io/badge/FRONTIER--AGENT-VS%20CODE%20EXTENSION-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![frontierharness](https://img.shields.io/badge/FRONTIERHARNESS-AGENT%20EXECUTION%20HARNESS-10B981?style=for-the-badge&logo=terminal&logoColor=white)](https://github.com/VikasPatel22/frontierharness)
 [![agent-skills](https://img.shields.io/badge/AGENT--SKILLS-PRODUCTION%20SUITE-6366F1?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/VikasPatel22/agent-skills)
 [![loopcircuit](https://img.shields.io/badge/LOOPCIRCUIT-AGENT%20CIRCUIT--BREAKER-FFB800?style=for-the-badge&logo=zap&logoColor=black)](https://github.com/VikasPatel22/loopcircuit)
@@ -33,6 +34,11 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![PyPI tuiharness](https://img.shields.io/badge/PyPI-TUIHARNESS%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/tuiharness/)
 [![PyPI searchharnes](https://img.shields.io/badge/PyPI-SEARCHHARNES%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/searchharnes/)
 [![PyPI everynow](https://img.shields.io/badge/PyPI-EVERYNOW%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/everynow/)
+
+[![TypeScript frontierharness-js](https://img.shields.io/badge/TypeScript-FRONTIERHARNESS--JS%20v0.1.2-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/frontierharness-js)
+[![TypeScript loopcircuit-js](https://img.shields.io/badge/TypeScript-LOOPCIRCUIT--JS%20v0.1.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/loopcircuit-js)
+[![TypeScript groundanchor-js](https://img.shields.io/badge/TypeScript-GROUNDANCHOR--JS%20v0.1.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/groundanchor-js)
+[![TypeScript searchharnes-js](https://img.shields.io/badge/TypeScript-SEARCHHARNES--JS%20v0.1.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/searchharnes-js)
 
 <br/>
 
@@ -86,8 +92,27 @@ frontier
 
 <br/>
 
+#### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code
+[![VS Code](https://img.shields.io/badge/VS%20Code-v0.1.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode/blob/main/LICENSE)
+[![Tests](https://img.shields.io/badge/Tests-5%2F5%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Deps-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
+
+Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) with a strict-CSP native sidebar cockpit, encrypted API key storage, and real-time grounding & safety guardrails:
+- **Multi-Provider Native Adapter**: Gemini, Anthropic Claude, OpenAI, OpenRouter, DeepSeek, Groq, Local Ollama, and custom OpenAI-compatible URLs with VS Code `SecretStorage`.
+- **Autonomy Modes & Inline Approvals**: Cycle `SAFE` → `AUTO` → `PLAN` (read-only) → `YOLO` via `Ctrl+Alt+M` or status bar, with inline Approve/Reject diff prompts in `SAFE` mode.
+- **Safety Stack Built In**: Workspace-bounded surgical diffs with pre-mutation checkpoints + one-click **Undo**, **LoopGovernor** anti-thrash protection, **GroundAnchor** verification badge on every reply, and zero-key **SearchHarnes** web search.
+
+```bash
+git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
+cd frontier-agent-vscode && npm install && npm test
+```
+
+<br/>
+
 #### 🚀 [frontierharness](https://github.com/VikasPatel22/frontierharness) — Production Tool Execution, Safety &amp; Cognitive Orchestration Harness for Autonomous AI Agents
 [![PyPI version](https://img.shields.io/badge/pypi-v0.1.2-E88D63?style=flat-square)](https://pypi.org/project/frontierharness/)
+[![TypeScript SDK](https://img.shields.io/badge/TypeScript-frontierharness--js%20v0.1.2-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/frontierharness-js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-1.08ms%20P50%20(Sub--10ms)-success?style=flat-square)](https://github.com/VikasPatel22/frontierharness)
@@ -150,6 +175,7 @@ git clone https://github.com/VikasPatel22/agent-skills.git
 
 #### ⚡ [loopcircuit](https://github.com/VikasPatel22/loopcircuit) — Autonomous Agent Loop Governor, Circuit-Breaker & Anti-Thrashing Engine
 [![PyPI version](https://img.shields.io/pypi/v/loopcircuit.svg?color=E88D63&style=flat-square)](https://pypi.org/project/loopcircuit/)
+[![TypeScript SDK](https://img.shields.io/badge/TypeScript-loopcircuit--js%20v0.1.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/loopcircuit-js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-24.3μs%20P50%20(Sub--1ms)-success?style=flat-square)](https://github.com/VikasPatel22/loopcircuit)
@@ -183,6 +209,7 @@ for step in agent_execution():
 
 #### 🛡️ [groundanchor](https://github.com/VikasPatel22/groundanchor) — Deterministic Factual Grounding & Hallucination Verifier for RAG & Agents
 [![PyPI version](https://img.shields.io/pypi/v/groundanchor.svg?color=E88D63&style=flat-square)](https://pypi.org/project/groundanchor/)
+[![TypeScript SDK](https://img.shields.io/badge/TypeScript-groundanchor--js%20v0.1.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/groundanchor-js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Latency](https://img.shields.io/badge/Latency-9.4ms%20P50%20(Sub--50ms)-success?style=flat-square)](https://github.com/VikasPatel22/groundanchor)
@@ -318,6 +345,7 @@ print(tui.diff("server/main.py", old_code, new_code, side_by_side=True))
 
 #### 🌐 [searchharnes](https://github.com/VikasPatel22/searchharnes) — Subscription-Free Web Search, Firecrawl-Killer Markdown Scraper & GroundAnchor Audit Engine for AI Agents
 [![PyPI version](https://img.shields.io/pypi/v/searchharnes.svg?color=E88D63&style=flat-square)](https://pypi.org/project/searchharnes/)
+[![TypeScript SDK](https://img.shields.io/badge/TypeScript-searchharnes--js%20v0.1.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/VikasPatel22/searchharnes-js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/searchharnes/blob/main/LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Parse Latency](https://img.shields.io/badge/Parse%20Latency-<0.4ms-emerald?style=flat-square)](https://github.com/VikasPatel22/searchharnes)
@@ -376,6 +404,18 @@ Benchmarked locally on Python 3.11 with zero external runtime dependencies:
 | **`edgemind-voice`** | **<250 ms** | **21.3x real-time** | 0-shot acoustic cloning in <50ms | Zero heavy dependencies; zero VRAM leak with auto-purge |
 | **`tuiharness`** | **0.069 ms** | **14,400+ ops/sec** | Sub-0.1ms render latency across math, markdown, & diffs | 24-bit TrueColor Shimmer, 20+ spinners, Git Diff TUI, 0 external dependencies |
 | **`searchharnes`** | **0.374 ms** (Parse) | **2,670+ docs/sec** | Sub-0.05ms (0.021 ms) GroundAnchor verification | 100% free search cascade, Firecrawl-killer HTML→Markdown, 0 external dependencies |
+
+### TypeScript / Node.js & VS Code Ecosystem
+
+Zero-dependency TypeScript ports with dual ESM + CommonJS exports, strict `.d.ts` declarations, and CLI binaries (verified on Node.js 22):
+
+| Package / Extension | Format | Bundle / Tarball | Verification | Key Feature |
+| :--- | :--- | :--- | :--- | :--- |
+| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | VS Code Extension + VSIX | **20.98 KB** `.vsix` | **5/5 passing** | Native multi-model coding sidebar, `SecretStorage`, inline `SAFE` approvals, checkpoints & GroundAnchor audit |
+| **[`frontierharness-js`](https://github.com/VikasPatel22/frontierharness-js)** | Dual ESM / CJS + CLI | **57.0 kB** | **9/9 passing** | Path-bounded `SafeFilesystem`, surgical diffs, `CheckpointManager`, RBAC triad & `DockerSandbox` |
+| **[`searchharnes-js`](https://github.com/VikasPatel22/searchharnes-js)** | Dual ESM / CJS + CLI | **34.4 kB** | **7/7 passing** | Zero-key DDG/SearXNG/Wiki search, SAX HTML→Markdown scraper, BFS domain crawler & tool schemas |
+| **[`groundanchor-js`](https://github.com/VikasPatel22/groundanchor-js)** | Dual ESM / CJS + CLI | **31.8 kB** | **9/9 passing** | `$2.4B == 2.4 billion dollars` currency/entity audit, polarity inversion detector & sync/async `guard()` |
+| **[`loopcircuit-js`](https://github.com/VikasPatel22/loopcircuit-js)** | Dual ESM / CJS + CLI | **25.1 kB** | **8/8 passing** | SHA-256 fingerprint parity with Python, 1-step & 2-step cycle detection, error vortex traps & `governed()` |
 
 ---
 
