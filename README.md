@@ -106,26 +106,26 @@ pip install "frontieragent[all] @ git+https://github.com/VikasPatel22/frontier-a
 
 <br/>
 
-#### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code (`FrontierAgent AI`)
+#### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code (`FrontierAgent Cockpit`)
 [![VS Code](https://img.shields.io/badge/VS%20Code-v0.3.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
-[![Extension ID](https://img.shields.io/badge/ID-VikasPatel22.frontieragent--ai-007ACC?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=VikasPatel22.frontieragent-ai)
+[![Extension ID](https://img.shields.io/badge/ID-VikasPatel22.frontieragent--cockpit-007ACC?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=VikasPatel22.frontieragent-cockpit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode/blob/main/LICENSE)
 [![Tests](https://img.shields.io/badge/Tests-15%2F15%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Deps-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 
-Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `52.5 KB` zero-dep `.vsix`) with a strict-CSP native sidebar cockpit, interactive `ask_user` pill selector + custom input, live SVG task checklists (`update_tasks`), live endpoint model switcher, and real-time grounding &amp; safety guardrails:
+Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `52.81 KB` zero-dep `.vsix`) with a strict-CSP native sidebar cockpit, interactive `ask_user` pill selector + custom input, live SVG task checklists (`update_tasks`), live endpoint model switcher, and real-time grounding &amp; safety guardrails:
 - **Two-Row Pill Composer, Shared `~/.frontier/` &amp; MCP**: Built-in Settings drawer (`SecretStorage` API keys with read-only `~/.frontier/config.json` fallback, `FRONTIER.md` &amp; `~/.frontier/skills/` auto-loading, `32K`–`1M` context presets, **MCP Servers** manager synced with `~/.frontier/mcp.json`) + searchable endpoint picker synced to `80%` auto-compaction.
 - **Live Timeline, LSP Diagnostics &amp; Browser Control**: Instant post-edit `vscode.languages.getDiagnostics()` injection, persistent CDP `:9222` / Chrome/Edge browser tools (`[e1]` refs + screenshot vision forwarding), streamed `Thought` steps, crisp SVG diff/command chips, and loose open file support.
 - **Safety Stack Built In**: `SAFE` / `AUTO` / `PLAN` / `YOLO` modes with inline approvals, workspace-bounded surgical diffs with one-click **Undo**, **LoopGovernor** anti-thrash breaker, **GroundAnchor** audit badges, and free **SearchHarnes** web search.
 
 ```bash
 # Download Options:
-# 1) Visual Studio Marketplace: VikasPatel22.frontieragent-ai
-# 2) Prebuilt VSIX Release:   https://github.com/VikasPatel22/frontier-agent-vscode/releases/latest (frontieragent-ai-0.3.0.vsix)
+# 1) Visual Studio Marketplace: VikasPatel22.frontieragent-cockpit
+# 2) Prebuilt VSIX Release:   https://github.com/VikasPatel22/frontier-agent-vscode/releases/latest (frontieragent-cockpit-0.3.0.vsix)
 # 3) Universal Installer:     curl -fsSL https://builtbyvikas.pages.dev/install.sh | bash  (or install.ps1 / install.bat)
 # 4) Clone, Test & Package from Source:
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
-cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-ai-0.3.0.vsix --force
+cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-cockpit-0.3.0.vsix --force
 ```
 
 <br/>
