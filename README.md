@@ -116,7 +116,7 @@ Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) wi
 ```bash
 # Full clone, test, package & install VS Code extension
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
-cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontier-agent-vscode-0.3.0.vsix --force
+cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-0.3.0.vsix --force
 ```
 
 <br/>
