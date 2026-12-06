@@ -87,7 +87,7 @@ An end-to-end terminal coding &amp; research AI agent uniting my entire agentic 
 - **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
 
 ```bash
-# Zero-Setup Universal Installers (CLI + frontier/fnr alias + ~/.frontier skills/memory)
+# Zero-Setup Universal Installers (CLI + frontier/fnr alias + ~/.frontier skills/memory + optional VS Code prompt)
 # Windows PowerShell:
 irm https://builtbyvikas.pages.dev/install.ps1 | iex
 # Windows CMD:
