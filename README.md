@@ -87,7 +87,7 @@ An end-to-end terminal coding &amp; research AI agent uniting my entire agentic 
 - **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
 
 ```bash
-# Zero-Setup Universal Installers (CLI + frontier/fnr alias + ~/.frontier skills/memory + VS Code extension)
+# Zero-Setup Universal Installers (CLI + frontier/fnr alias + ~/.frontier skills/memory)
 # Windows PowerShell:
 irm https://builtbyvikas.pages.dev/install.ps1 | iex
 # Windows CMD:
@@ -122,8 +122,7 @@ Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `5
 # Download Options:
 # 1) Visual Studio Marketplace: VikasPatel22.frontieragent-cockpit
 # 2) Prebuilt VSIX Release:   https://github.com/VikasPatel22/frontier-agent-vscode/releases/latest (frontieragent-cockpit-0.3.0.vsix)
-# 3) Universal Installer:     curl -fsSL https://builtbyvikas.pages.dev/install.sh | bash  (or install.ps1 / install.bat)
-# 4) Clone, Test & Package from Source:
+# 3) Clone, Test & Package from Source:
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
 cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-cockpit-0.3.0.vsix --force
 ```
