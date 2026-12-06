@@ -82,7 +82,7 @@ Currently focused on:
 An end-to-end terminal coding &amp; research AI agent uniting my entire agentic infrastructure (`frontierharness`, `loopcircuit`, `groundanchor`, `searchharnes`, `tuiharness`) into one interactive runtime:
 - **Multi-Model Router &amp; Live Gateways**: Native adapters for Gemini, Anthropic Claude, OpenAI-compatible gateways, local Ollama, and custom APIs with live model discovery, `attempt X/9` retry countdowns, and multimodal image/audio/video/PDF attachments.
 - **Safety, Anti-Loop &amp; Grounding Stack**: Safe/Auto/Plan/Yolo autonomy modes, workspace sandboxing, pre-mutation checkpoints with `/rewind` &amp; `/undo`, automatic 3-tier context compaction, `loopcircuit` thrash protection, and `groundanchor` factual audits.
-- **Modular `~/.frontier/skills/` Engine**: Recursive auto-discovery of `SKILL.md` modules, per-prompt relevance matching, on-demand skill loading &amp; script execution tools, and `/skills` management.
+- **Global Memory &amp; Modular Skills**: Auto-creates and live-loads concise `~/.frontier/FRONTIER.md` global instructions per turn alongside recursive `~/.frontier/skills/` (`SKILL.md`) auto-discovery, relevance matching, and `/skills` management.
 - **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
 
 ```bash
@@ -95,13 +95,13 @@ frontier
 #### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code
 [![VS Code](https://img.shields.io/badge/VS%20Code-v0.1.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-5%2F5%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![Tests](https://img.shields.io/badge/Tests-8%2F8%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Deps-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 
-Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) with a strict-CSP native sidebar cockpit, encrypted API key storage, and real-time grounding & safety guardrails:
-- **Multi-Provider Native Adapter**: Gemini, Anthropic Claude, OpenAI, OpenRouter, DeepSeek, Groq, Local Ollama, and custom OpenAI-compatible URLs with VS Code `SecretStorage`.
-- **Autonomy Modes & Inline Approvals**: Cycle `SAFE` → `AUTO` → `PLAN` (read-only) → `YOLO` via `Ctrl+Alt+M` or status bar, with inline Approve/Reject diff prompts in `SAFE` mode.
-- **Safety Stack Built In**: Workspace-bounded surgical diffs with pre-mutation checkpoints + one-click **Undo**, **LoopGovernor** anti-thrash protection, **GroundAnchor** verification badge on every reply, and zero-key **SearchHarnes** web search.
+Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) with a strict-CSP native sidebar cockpit, live endpoint model switcher, and real-time grounding &amp; safety guardrails:
+- **Two-Row Pill Composer &amp; Live Model Switcher**: Built-in Settings drawer (`SecretStorage` API keys, Gemini/Claude/OpenAI/OpenRouter/DeepSeek/Groq/Ollama/custom base URLs) paired with a searchable endpoint model picker (`GET /models` &amp; `/api/tags`).
+- **Live Execution Timeline &amp; Editor Awareness**: Streamed `Thought` steps, expandable file/command diff chips, live `Working` timer, active editor + open tab context injection, and support for loose open files outside workspace folders.
+- **Safety Stack Built In**: `SAFE` / `AUTO` / `PLAN` / `YOLO` modes with inline approvals, workspace-bounded surgical diffs with one-click **Undo**, **LoopGovernor** anti-thrash breaker, **GroundAnchor** audit badges, and free **SearchHarnes** web search.
 
 ```bash
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
@@ -411,7 +411,7 @@ Zero-dependency TypeScript engines bundled all-in-one inside `frontier-agent-vsc
 
 | Package / Extension | Format | Bundle / Tarball | Verification | Key Feature |
 | :--- | :--- | :--- | :--- | :--- |
-| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **21.27 KB** `.vsix` | **5/5 passing** | Bundles all 4 JS engines inside a multi-model coding sidebar (`SecretStorage`, `SAFE` approvals, checkpoints) |
+| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **31.35 KB** `.vsix` | **8/8 passing** | Bundles all 4 JS engines inside a live-timeline coding sidebar (endpoint model switcher, `SecretStorage`, editor context, checkpoints) |
 | **[`frontierharness-js`](https://github.com/VikasPatel22/frontierharness-js)** | Dual ESM / CJS + CLI | **57.0 kB** | **9/9 passing** | Path-bounded `SafeFilesystem`, surgical diffs, `CheckpointManager`, RBAC triad & `DockerSandbox` |
 | **[`searchharnes-js`](https://github.com/VikasPatel22/searchharnes-js)** | Dual ESM / CJS + CLI | **34.4 kB** | **7/7 passing** | Zero-key DDG/SearXNG/Wiki search, SAX HTML→Markdown scraper, BFS domain crawler & tool schemas |
 | **[`groundanchor-js`](https://github.com/VikasPatel22/groundanchor-js)** | Dual ESM / CJS + CLI | **31.8 kB** | **9/9 passing** | `$2.4B == 2.4 billion dollars` currency/entity audit, polarity inversion detector & sync/async `guard()` |
