@@ -74,49 +74,58 @@ Currently focused on:
 
 #### 🤖 [frontier-agent](https://github.com/VikasPatel22/frontier-agent) — Sovereign Multi-Model Autonomous Coding CLI &amp; Terminal Cockpit
 [![PyPI version](https://img.shields.io/badge/pypi-v0.3.0-E88D63?style=flat-square)](https://pypi.org/project/frontieragent/)
+[![GitHub Release](https://img.shields.io/badge/Releases-frontier.exe%20%7C%20fnr.exe-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-24%2F24%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
+[![Tests](https://img.shields.io/badge/Tests-26%2F26%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Multi-Model](https://img.shields.io/badge/Models-Gemini%20%7C%20Claude%20%7C%20OpenAI%20%7C%20Ollama%20%7C%20Custom-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 
-An end-to-end terminal coding &amp; research AI agent uniting my entire agentic infrastructure (`frontierharness`, `loopcircuit`, `groundanchor`, `searchharnes`, `tuiharness`) into one interactive runtime:
+An end-to-end terminal coding &amp; research AI agent uniting my entire agentic infrastructure (`frontierharness`, `loopcircuit`, `groundanchor`, `searchharnes`, `tuiharness`) into one interactive runtime (`frontier` / `fnr`):
+- **Intent-Aware Routing, `ask_user` &amp; Live Checklists**: Crisp direct answers for questions, interactive `↑/↓` option selector (`ask_user`) across all autonomy modes, live `update_tasks` checklist rendering, and offline `skills.zip` + `FRONTIER.md` auto-hydration via `frontier init`.
 - **Multi-Model Router, Live Gateways &amp; MCP**: Native adapters for Gemini, Anthropic Claude, OpenAI-compatible gateways, local Ollama, and custom APIs with live SSE phase telemetry, `attempt X/9` retry countdowns, multimodal attachments, and built-in **MCP** (`~/.frontier/mcp.json`, stdio + HTTP/SSE, `/mcp`).
 - **Built-in LSP, Browser CDP &amp; Safety Guardrails**: Lazy stdio **LSP Diagnostics** (`pyright`, `typescript-language-server`, `gopls`, `rust-analyzer`), persistent Chromium **`browser_*`** control via system Chrome/Edge + CDP `:9222` (`[e1]` accessibility refs &amp; screenshot vision), Safe/Auto/Plan/Yolo modes, `/rewind` &amp; `/steps`, per-model context ceilings (`32K`–`1M`) synced to `80%` compaction, and `groundanchor` audits.
-- **Global Memory &amp; Modular Skills**: Auto-creates and live-loads concise `~/.frontier/FRONTIER.md` global instructions per turn alongside recursive `~/.frontier/skills/` (`SKILL.md`) auto-discovery, relevance matching, and `/skills` management.
 - **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
 
 ```bash
-# Minimal core CLI
-pip install frontieragent && frontier
+# Zero-Setup Universal Installers (CLI + frontier/fnr alias + ~/.frontier skills/memory + VS Code extension)
+# Windows PowerShell:
+irm https://builtbyvikas.pages.dev/install.ps1 | iex
+# Windows CMD:
+curl -fsSL https://builtbyvikas.pages.dev/install.bat -o %TEMP%\install.bat && %TEMP%\install.bat
+# macOS / Linux / Git Bash / WSL:
+curl -fsSL https://builtbyvikas.pages.dev/install.sh | bash
 
-# Full everything: core + PDF/Office docs + Playwright + Chromium
+# PyPI Minimal Core vs Full Everything ([docs] + Playwright Chromium)
+pip install frontieragent && frontier
 pip install --upgrade "frontieragent[all]" && python -m playwright install chromium
 
-# Windows PowerShell (full everything)
-pip install --upgrade "frontieragent[all]"; if ($?) { python -m playwright install chromium }
-
-# Connect external MCP servers (stdio or Streamable HTTP)
-frontier mcp add docs --url https://mcp.example.com/mcp
-frontier mcp list
+# Direct GitHub Source or Standalone Release Binary (frontier.exe / fnr.exe)
+pip install "frontieragent[all] @ git+https://github.com/VikasPatel22/frontier-agent.git"
+# Standalone binaries & offline bundles: https://github.com/VikasPatel22/frontier-agent/releases/latest
 ```
 
 <br/>
 
-#### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code
+#### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code (`FrontierAgent AI`)
 [![VS Code](https://img.shields.io/badge/VS%20Code-v0.3.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![Extension ID](https://img.shields.io/badge/ID-VikasPatel22.frontieragent--ai-007ACC?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=VikasPatel22.frontieragent-ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-14%2F14%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![Tests](https://img.shields.io/badge/Tests-15%2F15%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Deps-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 
-Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) with a strict-CSP native sidebar cockpit, live endpoint model switcher, and real-time grounding &amp; safety guardrails:
+Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `52.5 KB` zero-dep `.vsix`) with a strict-CSP native sidebar cockpit, interactive `ask_user` pill selector + custom input, live SVG task checklists (`update_tasks`), live endpoint model switcher, and real-time grounding &amp; safety guardrails:
 - **Two-Row Pill Composer, Shared `~/.frontier/` &amp; MCP**: Built-in Settings drawer (`SecretStorage` API keys with read-only `~/.frontier/config.json` fallback, `FRONTIER.md` &amp; `~/.frontier/skills/` auto-loading, `32K`–`1M` context presets, **MCP Servers** manager synced with `~/.frontier/mcp.json`) + searchable endpoint picker synced to `80%` auto-compaction.
 - **Live Timeline, LSP Diagnostics &amp; Browser Control**: Instant post-edit `vscode.languages.getDiagnostics()` injection, persistent CDP `:9222` / Chrome/Edge browser tools (`[e1]` refs + screenshot vision forwarding), streamed `Thought` steps, crisp SVG diff/command chips, and loose open file support.
 - **Safety Stack Built In**: `SAFE` / `AUTO` / `PLAN` / `YOLO` modes with inline approvals, workspace-bounded surgical diffs with one-click **Undo**, **LoopGovernor** anti-thrash breaker, **GroundAnchor** audit badges, and free **SearchHarnes** web search.
 
 ```bash
-# Full clone, test, package & install VS Code extension
+# Download Options:
+# 1) Visual Studio Marketplace: VikasPatel22.frontieragent-ai
+# 2) Prebuilt VSIX Release:   https://github.com/VikasPatel22/frontier-agent-vscode/releases/latest (frontieragent-ai-0.3.0.vsix)
+# 3) Universal Installer:     curl -fsSL https://builtbyvikas.pages.dev/install.sh | bash  (or install.ps1 / install.bat)
+# 4) Clone, Test & Package from Source:
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
-cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-0.3.0.vsix --force
+cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-ai-0.3.0.vsix --force
 ```
 
 <br/>
