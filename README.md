@@ -86,8 +86,18 @@ An end-to-end terminal coding &amp; research AI agent uniting my entire agentic 
 - **TrueColor Terminal Cockpit**: Flicker-free synchronized output, native smooth mouse scroll, compact `[Pasted text #1 +N lines]` chips, live mid-turn steering &amp; `/btw`, `/resume`, and double-`ESC` exit.
 
 ```bash
-pip install frontieragent
-frontier
+# Minimal core CLI
+pip install frontieragent && frontier
+
+# Full everything: core + PDF/Office docs + Playwright + Chromium
+pip install --upgrade "frontieragent[all]" && python -m playwright install chromium
+
+# Windows PowerShell (full everything)
+pip install --upgrade "frontieragent[all]"; if ($?) { python -m playwright install chromium }
+
+# Connect external MCP servers (stdio or Streamable HTTP)
+frontier mcp add docs --url https://mcp.example.com/mcp
+frontier mcp list
 ```
 
 <br/>
@@ -104,8 +114,9 @@ Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) wi
 - **Safety Stack Built In**: `SAFE` / `AUTO` / `PLAN` / `YOLO` modes with inline approvals, workspace-bounded surgical diffs with one-click **Undo**, **LoopGovernor** anti-thrash breaker, **GroundAnchor** audit badges, and free **SearchHarnes** web search.
 
 ```bash
+# Full clone, test, package & install VS Code extension
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
-cd frontier-agent-vscode && npm install && npm test
+cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontier-agent-vscode-0.3.0.vsix --force
 ```
 
 <br/>
