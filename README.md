@@ -105,11 +105,11 @@ frontier mcp list
 #### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code
 [![VS Code](https://img.shields.io/badge/VS%20Code-v0.3.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-13%2F13%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![Tests](https://img.shields.io/badge/Tests-14%2F14%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Deps-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 
 Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`) with a strict-CSP native sidebar cockpit, live endpoint model switcher, and real-time grounding &amp; safety guardrails:
-- **Two-Row Pill Composer, Model Switcher &amp; MCP**: Built-in Settings drawer (`SecretStorage` API keys, custom URLs, `32K`–`1M` context presets saved per model, **MCP Servers** manager synced with `~/.frontier/mcp.json`) + searchable endpoint picker (`GET /models` &amp; `/api/tags`) synced to `80%` auto-compaction.
+- **Two-Row Pill Composer, Shared `~/.frontier/` &amp; MCP**: Built-in Settings drawer (`SecretStorage` API keys with read-only `~/.frontier/config.json` fallback, `FRONTIER.md` &amp; `~/.frontier/skills/` auto-loading, `32K`–`1M` context presets, **MCP Servers** manager synced with `~/.frontier/mcp.json`) + searchable endpoint picker synced to `80%` auto-compaction.
 - **Live Timeline, LSP Diagnostics &amp; Browser Control**: Instant post-edit `vscode.languages.getDiagnostics()` injection, persistent CDP `:9222` / Chrome/Edge browser tools (`[e1]` refs + screenshot vision forwarding), streamed `Thought` steps, crisp SVG diff/command chips, and loose open file support.
 - **Safety Stack Built In**: `SAFE` / `AUTO` / `PLAN` / `YOLO` modes with inline approvals, workspace-bounded surgical diffs with one-click **Undo**, **LoopGovernor** anti-thrash breaker, **GroundAnchor** audit badges, and free **SearchHarnes** web search.
 
@@ -422,7 +422,7 @@ Zero-dependency TypeScript engines bundled all-in-one inside `frontier-agent-vsc
 
 | Package / Extension | Format | Bundle / Tarball | Verification | Key Feature |
 | :--- | :--- | :--- | :--- | :--- |
-| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **47.69 KB** `.vsix` | **13/13 passing** | Bundles all 4 JS engines inside a live-timeline coding sidebar (LSP diagnostics, MCP stdio/HTTP + image vision, CDP `:9222` browser tools, inline SVGs, 60 steps) |
+| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **50.54 KB** `.vsix` | **14/14 passing** | Bundles all 4 JS engines inside a live-timeline coding sidebar (LSP diagnostics, shared `FRONTIER.md`/`skills/`/`mcp.json`, CDP `:9222` browser tools, inline SVGs, 60 steps) |
 | **[`frontierharness-js`](https://github.com/VikasPatel22/frontierharness-js)** | Dual ESM / CJS + CLI | **57.0 kB** | **9/9 passing** | Path-bounded `SafeFilesystem`, surgical diffs, `CheckpointManager`, RBAC triad & `DockerSandbox` |
 | **[`searchharnes-js`](https://github.com/VikasPatel22/searchharnes-js)** | Dual ESM / CJS + CLI | **34.4 kB** | **7/7 passing** | Zero-key DDG/SearXNG/Wiki search, SAX HTML→Markdown scraper, BFS domain crawler & tool schemas |
 | **[`groundanchor-js`](https://github.com/VikasPatel22/groundanchor-js)** | Dual ESM / CJS + CLI | **31.8 kB** | **9/9 passing** | `$2.4B == 2.4 billion dollars` currency/entity audit, polarity inversion detector & sync/async `guard()` |
