@@ -25,7 +25,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![searchharnes](https://img.shields.io/badge/SEARCHHARNES-FREE%20SEARCH%20%26%20SCRAPER-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/VikasPatel22/searchharnes)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
-[![PyPI frontieragent](https://img.shields.io/badge/PyPI-FRONTIERAGENT%20v0.4.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontieragent/)
+[![PyPI frontieragent](https://img.shields.io/badge/PyPI-FRONTIERAGENT%20v0.4.2-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontieragent/)
 [![PyPI frontierharness](https://img.shields.io/badge/PyPI-FRONTIERHARNESS%20v0.1.3-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontierharness/)
 [![PyPI loopcircuit](https://img.shields.io/badge/PyPI-LOOPCIRCUIT%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/loopcircuit/)
 [![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
@@ -73,10 +73,10 @@ Currently focused on:
 ### Featured Systems &amp; Open Source
 
 #### 🤖 [frontier-agent](https://github.com/VikasPatel22/frontier-agent) — Sovereign Multi-Model Autonomous Coding CLI &amp; Terminal Cockpit
-[![PyPI version](https://img.shields.io/badge/pypi-v0.4.1-E88D63?style=flat-square)](https://pypi.org/project/frontieragent/)
+[![PyPI version](https://img.shields.io/badge/pypi-v0.4.2-E88D63?style=flat-square)](https://pypi.org/project/frontieragent/)
 [![GitHub Release](https://img.shields.io/badge/Releases-frontier.exe%20%7C%20fnr.exe-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-28%2F28%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
+[![Tests](https://img.shields.io/badge/Tests-29%2F29%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Multi-Model](https://img.shields.io/badge/Models-Gemini%20%7C%20Claude%20%7C%20OpenAI%20%7C%20Ollama%20%7C%20Custom-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 
@@ -107,13 +107,13 @@ pip install "frontieragent[all] @ git+https://github.com/VikasPatel22/frontier-a
 <br/>
 
 #### 🧩 [frontier-agent-vscode](https://github.com/VikasPatel22/frontier-agent-vscode) — Sovereign Multi-Model AI Coding Sidebar for Visual Studio Code (`FrontierAgent Cockpit`)
-[![VS Code](https://img.shields.io/badge/VS%20Code-v0.4.0-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![VS Code](https://img.shields.io/badge/VS%20Code-v0.4.1-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![Extension ID](https://img.shields.io/badge/ID-VikasPatel22.frontieragent--cockpit-007ACC?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=VikasPatel22.frontieragent-cockpit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-16%2F16%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
+[![Tests](https://img.shields.io/badge/Tests-17%2F17%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Deps-Zero-E88D63?style=flat-square)](https://github.com/VikasPatel22/frontier-agent-vscode)
 
-Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `53.2 KB` zero-dep `.vsix`) with a strict-CSP native sidebar cockpit, interactive `ask_user` pill selector + custom input, live SVG task checklists (`update_tasks`), live endpoint model switcher, and real-time grounding &amp; safety guardrails:
+Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `53.48 KB` zero-dep `.vsix`) with a strict-CSP native sidebar cockpit, interactive `ask_user` pill selector + custom input, live SVG task checklists (`update_tasks`), live endpoint model switcher, and real-time grounding &amp; safety guardrails:
 - **Two-Row Pill Composer, Shared `~/.frontier/` &amp; MCP**: Built-in Settings drawer (`SecretStorage` API keys with read-only `~/.frontier/config.json` fallback, `FRONTIER.md` &amp; `~/.frontier/skills/` auto-loading, `32K`–`1M` context presets, **MCP Servers** manager synced with `~/.frontier/mcp.json`) + searchable endpoint picker synced to `80%` auto-compaction.
 - **Live Timeline, LSP Diagnostics &amp; Browser Control**: Instant post-edit `vscode.languages.getDiagnostics()` injection, persistent CDP `:9222` / Chrome/Edge browser tools (`[e1]` refs + screenshot vision forwarding), streamed `Thought` steps, crisp SVG diff/command chips, and loose open file support.
 - **Safety Stack Built In**: `SAFE` / `AUTO` / `PLAN` / `YOLO` modes with inline approvals, workspace-bounded surgical diffs with one-click **Undo**, **LoopGovernor** anti-thrash breaker, **GroundAnchor** audit badges, and free **SearchHarnes** web search.
@@ -121,10 +121,10 @@ Brings the full Frontier Agent architecture inside **VS Code** (`Ctrl+Alt+A`, `5
 ```bash
 # Download Options:
 # 1) Visual Studio Marketplace: VikasPatel22.frontieragent-cockpit
-# 2) Prebuilt VSIX Release:   https://github.com/VikasPatel22/frontier-agent-vscode/releases/latest (frontieragent-cockpit-0.4.0.vsix)
+# 2) Prebuilt VSIX Release:   https://github.com/VikasPatel22/frontier-agent-vscode/releases/latest (frontieragent-cockpit-0.4.1.vsix)
 # 3) Clone, Test & Package from Source:
 git clone https://github.com/VikasPatel22/frontier-agent-vscode.git
-cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-cockpit-0.4.0.vsix --force
+cd frontier-agent-vscode && npm install && npm test && npx @vscode/vsce package --no-dependencies && code --install-extension ./frontieragent-cockpit-0.4.1.vsix --force
 ```
 
 <br/>
@@ -430,7 +430,7 @@ Zero-dependency TypeScript engines bundled all-in-one inside `frontier-agent-vsc
 
 | Package / Extension | Format | Bundle / Tarball | Verification | Key Feature |
 | :--- | :--- | :--- | :--- | :--- |
-| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **53.2 KB** `.vsix` | **16/16 passing** | Bundles all 4 JS engines inside a live-timeline coding sidebar (LSP diagnostics, shared `FRONTIER.md`/`skills/`/`mcp.json`, CDP `:9222` browser tools, inline SVGs, subdir `cwd`, 60 steps) |
+| **[`frontier-agent-vscode`](https://github.com/VikasPatel22/frontier-agent-vscode)** | All-in-One VS Code Extension | **53.48 KB** `.vsix` | **17/17 passing** | Bundles all 4 JS engines inside a live-timeline coding sidebar (LSP diagnostics, shared `FRONTIER.md`/`skills/`/`mcp.json`, CDP `:9222` browser tools, inline SVGs, subdir `cwd`, 60 steps) |
 | **[`frontierharness-js`](https://github.com/VikasPatel22/frontierharness-js)** | Dual ESM / CJS + CLI | **57.0 kB** | **10/10 passing** | Path-bounded `SafeFilesystem`, subdir `cwd` validation, surgical diffs, `CheckpointManager`, RBAC triad & `DockerSandbox` |
 | **[`searchharnes-js`](https://github.com/VikasPatel22/searchharnes-js)** | Dual ESM / CJS + CLI | **34.4 kB** | **7/7 passing** | Zero-key DDG/SearXNG/Wiki search, SAX HTML→Markdown scraper, BFS domain crawler & tool schemas |
 | **[`groundanchor-js`](https://github.com/VikasPatel22/groundanchor-js)** | Dual ESM / CJS + CLI | **31.8 kB** | **9/9 passing** | `$2.4B == 2.4 billion dollars` currency/entity audit, polarity inversion detector & sync/async `guard()` |
