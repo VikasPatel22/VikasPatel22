@@ -25,7 +25,7 @@ Building zero-hallucination AI systems · Bespoke interfaces · Production-grade
 [![searchharnes](https://img.shields.io/badge/SEARCHHARNES-FREE%20SEARCH%20%26%20SCRAPER-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/VikasPatel22/searchharnes)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-VIKAS%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-patel-234487386)
-[![PyPI frontieragent](https://img.shields.io/badge/PyPI-FRONTIERAGENT%20v0.4.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontieragent/)
+[![PyPI frontieragent](https://img.shields.io/badge/PyPI-FRONTIERAGENT%20v0.4.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontieragent/)
 [![PyPI frontierharness](https://img.shields.io/badge/PyPI-FRONTIERHARNESS%20v0.1.3-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/frontierharness/)
 [![PyPI loopcircuit](https://img.shields.io/badge/PyPI-LOOPCIRCUIT%20v0.1.1-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/loopcircuit/)
 [![PyPI groundanchor](https://img.shields.io/badge/PyPI-GROUNDANCHOR%20v0.1.0-3776AB?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/groundanchor/)
@@ -73,10 +73,10 @@ Currently focused on:
 ### Featured Systems &amp; Open Source
 
 #### 🤖 [frontier-agent](https://github.com/VikasPatel22/frontier-agent) — Sovereign Multi-Model Autonomous Coding CLI &amp; Terminal Cockpit
-[![PyPI version](https://img.shields.io/badge/pypi-v0.4.0-E88D63?style=flat-square)](https://pypi.org/project/frontieragent/)
+[![PyPI version](https://img.shields.io/badge/pypi-v0.4.1-E88D63?style=flat-square)](https://pypi.org/project/frontieragent/)
 [![GitHub Release](https://img.shields.io/badge/Releases-frontier.exe%20%7C%20fnr.exe-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/VikasPatel22/frontier-agent/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-27%2F27%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
+[![Tests](https://img.shields.io/badge/Tests-28%2F28%20Passing-brightgreen?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Multi-Model](https://img.shields.io/badge/Models-Gemini%20%7C%20Claude%20%7C%20OpenAI%20%7C%20Ollama%20%7C%20Custom-0F172A?style=flat-square)](https://github.com/VikasPatel22/frontier-agent)
 
